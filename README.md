@@ -11,9 +11,9 @@
 ### Mohd Sartaj Raza
 **MERN Stack Developer · Full Stack Developer · Problem Solver**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/MohdSartajRaza)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohd-sartaj-raza-148376231/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:razasartaj264@gmail.com)
 
 </div>
 
@@ -65,7 +65,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=mohdsartajraza&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Most used languages">
 
 <br>
@@ -94,9 +94,9 @@
 
 ## 🤝 Let's Connect
 
-- **GitHub:** https://github.com/YOUR_GITHUB_USERNAME
-- **LinkedIn:** https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/
-- **Email:** YOUR_EMAIL@example.com
+- **GitHub:** https://github.com/MohdSartajRaza
+- **LinkedIn:** https://www.linkedin.com/in/mohd-sartaj-raza-148376231/
+- **Email:** razasartaj264@gmail.com
 
 <div align="center">
 
