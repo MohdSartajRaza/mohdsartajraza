@@ -1,0 +1,45 @@
+MOHD SARTAJ RAZA — ANIMATED GITHUB PROFILE
+===========================================
+
+FILES
+-----
+README.md                         Profile README content
+banner.svg                        Animated neon / terminal banner (avatar embedded)
+banner-light.svg                  Light-theme banner
+lanyard.svg                       Animated swinging ID badge (avatar embedded)
+stats.svg                         Local profile snapshot cards
+langs.svg                         Animated skill bars
+trophies.svg                      Animated trophy case
+assets/sartaj-avatar.png           Generated anime developer avatar
+assets/avatar-embed.png            Optimized avatar used inside SVGs
+.github/workflows/github-snake.yml Contribution snake action
+
+SETUP
+-----
+1. On GitHub create a PUBLIC repository named EXACTLY your GitHub username.
+   Example: username = sartajraza -> repository = sartajraza.
+2. Initialize it with README.md.
+3. Upload the contents of this folder to the repository root. Keep the .github/workflows folder.
+4. Edit README.md and replace:
+   YOUR_GITHUB_USERNAME -> your exact GitHub username
+   YOUR_LINKEDIN_USERNAME -> your LinkedIn profile handle
+   YOUR_EMAIL@example.com -> your public contact email
+   Project One/Two/Three -> actual project names, descriptions and links.
+5. Commit README and SVGs.
+6. Open Actions, enable workflows if prompted, choose Generate Contribution Snake,
+   and click Run workflow. The snake should appear after the workflow publishes
+   the output branch; it will refresh daily.
+
+CACHE
+-----
+If an SVG change does not appear, bump ?v=1 to ?v=2 in README.md after committing
+the changed SVG. Commit the SVG first, then README with the updated version.
+
+NOTES
+-----
+- GitHub README strips JavaScript. These animations use SVG/CSS/SMIL.
+- The generated avatar is a generic anime-style illustration, not a likeness of you.
+- GitHub stat services are third-party and may occasionally rate-limit. Local
+  cards (stats.svg, langs.svg, trophies.svg) remain available independently.
+- Static snapshot card values describe details supplied by you (2 years, B.Tech '24,
+  MERN + DSA). Update them as your experience and focus change.
